@@ -8,6 +8,10 @@
 
     <div id="form-pc" style="display:none;">
         <div class="form-group">
+    <label>IP Address:</label>
+    <input type="text" id="in-ip" class="form-input" placeholder="Contoh: 192.168.1.50">
+    </div>
+        <div class="form-group">
             <label>Monitor:</label>
             <input type="text" id="in-monitor" class="form-input">
         </div>
